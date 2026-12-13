@@ -2,7 +2,7 @@
 
 A WhatsApp assistant that helps a household keep track of what is in the pantry, fridge and freezer, warns before food expires, and suggests how to store and cook what is about to go off. The goal is less food waste with as little typing as possible.
 
-> **Status: design only.** There is no application code in this folder yet. The full version 1 design is in [docs/design-v1.md](docs/design-v1.md).
+> **Status: design only.** There is no application code in this folder yet. The full version 1 design is in [docs/design-v1.md](docs/design-v1.md), and the phased build plan is in [docs/build-plan-v1.md](docs/build-plan-v1.md).
 
 ## What it does
 
@@ -40,7 +40,8 @@ See the design doc for the data model, conversation model, usage limits, admin r
 
 - `README.md`: this overview
 - `docs/design-v1.md`: version 1 design, exported from the editable [Claude Doc](https://claude.ai/artifact/VNyDVvSL4NasBq9hQ3T45h)
+- `docs/build-plan-v1.md`: version 1 build plan (accounts to set up, local Docker setup, 7 build phases and the cloud move), exported from its [Claude Doc](https://claude.ai/artifact/5QHag9kzkMDeetuNmfP4Hi)
 
 ## Next steps
 
-Development starts on the WhatsApp Business test account and test number. Production WhatsApp setup (permanent token, production numbers, approved templates) comes later.
+Development follows the [build plan](docs/build-plan-v1.md): it runs locally in Docker on a Mac against the WhatsApp Business test number, phase by phase, then moves to Railway or Render. Production WhatsApp setup (permanent token, production numbers, approved templates) comes later.
