@@ -1,0 +1,13 @@
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+httpx==0.29.0
+SQLAlchemy==2.1.10
+pydantic-settings==2.16.4
+anthropic==2.17.0
+zxing-cpp==3.2.1
+pillow==13.0.0
+APScheduler==3.11.3
+PyJWT==2.15.1
+python-multipart==0.0.36
+# Postgres in production: uncomment and set DATABASE_URL=postgresql+psycopg://...
+# psycopg[binary]

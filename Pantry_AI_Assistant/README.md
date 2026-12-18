@@ -1,8 +1,8 @@
 # Pantry AI Assistant
 
-A WhatsApp assistant that helps a household keep track of what is in the pantry, fridge and freezer, warns before food expires, and suggests how to store and cook what is about to go off. The goal is less food waste with as little typing as possible.
+A WhatsApp assistant (with Android and iPhone apps to follow) that helps a household keep track of what is in the pantry, fridge and freezer, warns before food expires, and suggests how to store and cook what is about to go off. The goal is less food waste with as little typing as possible.
 
-> **Status: design only.** There is no application code in this folder yet. The full version 1 design is in [docs/design-v1.md](docs/design-v1.md), and the phased build plan is in [docs/build-plan-v1.md](docs/build-plan-v1.md).
+> **Status:** a working prototype backend is in [backend/](backend). It serves the WhatsApp bot today and has a REST API ready for the planned Android and iPhone apps, all on the same services and database (see [docs/multi-frontend-design.md](docs/multi-frontend-design.md)). The full version 1 design is in [docs/design-v1.md](docs/design-v1.md), and the phased build plan is in [docs/build-plan-v1.md](docs/build-plan-v1.md).
 
 ## What it does
 
@@ -39,6 +39,8 @@ See the design doc for the data model, conversation model, usage limits, admin r
 ## Folder layout
 
 - `README.md`: this overview
+- `backend/`: the prototype backend (FastAPI): WhatsApp webhook, mobile app REST API, shared core services and tests
+- `docs/multi-frontend-design.md`: how one backend serves WhatsApp and the mobile apps
 - `docs/design-v1.md`: version 1 design, exported from the editable [Claude Doc](https://claude.ai/artifact/VNyDVvSL4NasBq9hQ3T45h)
 - `docs/build-plan-v1.md`: version 1 build plan (accounts to set up, local Docker setup, 7 build phases and the cloud move), exported from its [Claude Doc](https://claude.ai/artifact/5QHag9kzkMDeetuNmfP4Hi)
 
